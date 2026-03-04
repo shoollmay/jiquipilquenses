@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<title>Turismo - Jiquipilquenses</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<!-- ====== MENÚ SUPERIOR ====== -->
+<nav class="navbar">
+    <div class="logo">Jiquipilco</div>
+
+    <div class="links">
+        <a href="index.html">Inicio</a>
+        <a href="localizacion.html">Localización</a>
+        <a href="historia.html">Historia</a>
+        <a href="codice.html">Códice</a>
+        <a href="lenguas.html">Lenguas</a>
+        <a href="patrimonio.html">Patrimonio Histórico</a>
+    </div>
+</nav>
+
+<section class="turismo-seccion">
+
+    <!-- BLOQUE TITULO NEGRO -->
+    <div class="turismo-header">
+        <h1>Patrimonio Histórico</h1>
+        <p>Descubre la riqueza histórica y cultural de nuestro municipio.</p>
+    </div>
+
+<!-- SECCIÓN PATRIMONIO CON IMAGEN Y BOTONES -->
+<div class="patrimonio-contenedor">
+
+    <div class="patrimonio-botones">
+
+    <button onclick="abrirModal('parroquia')" class="btn-img">
+        <img src="imagenes/parroquia.jpg" alt="Parroquia">
+        <span>Parroquia</span>
+    </button>
+
+    <button onclick="abrirModal('santuario')" class="btn-img">
+        <img src="imagenes/santuario1.jpg" alt="Santuario">
+        <span>Santuario</span>
+    </button>
+
+    <button onclick="abrirModal('feria')" class="btn-img">
+        <img src="imagenes/pulque.jpg" >
+        <span>Feria del Pulque</span>
+    </button>
+
+</div>
+
+</div>
+
+<!-- MODAL TURISMO -->
+<div id="modalTurismo" class="modal">
+    <div class="modal-contenido">
+        <span class="cerrar" onclick="cerrarModal()">&times;</span>
+        <div id="modalInfo"></div>
+    </div>
+</div>
+
+<script>
+
+const modal = document.getElementById("modalTurismo");
+const modalInfo = document.getElementById("modalInfo");
+
+function abrirModal(lugar) {
+
+    let contenido = "";
+
+    /* ================= PARROQUIA ================= */
+    if(lugar === "parroquia"){
+        contenido = `
+        <h2>Parroquia de San Juan Bautista</h2>
+
+ 
+
+        <p>
+        La Parroquia de San Juan Bautista constituye un referente material clave 
+        para comprender la transformación del territorio otomí-mazahua durante el siglo XVI.
+        Desde la arqueología histórica, no es solo un templo, sino evidencia del proceso
+        de reorganización social tras la Conquista.
+        </p>
+
+        <p>
+        Antes del siglo XVI, la región estaba habitada por otomíes y mazahuas,
+        quienes concebían el territorio como un espacio sagrado vinculado a cerros,
+        manantiales y centros ceremoniales.
+        </p>
+
+        <p>
+        Con la Conquista se implementaron las congregaciones indígenas,
+        reorganizando el espacio bajo el modelo novohispano: plaza central,
+        templo y edificios administrativos.
+        </p>
+
+        <p>
+        Arquitectónicamente presenta muros de piedra volcánica,
+        diseño sobrio y ubicación estratégica frente a la plaza,
+        reflejando el poder colonial.
+        </p>
+
+        <p>
+        Con el tiempo, el templo también fue espacio de registro civil
+        y organización comunitaria, además de desarrollar procesos
+        de sincretismo cultural entre tradiciones indígenas y cristianas.
+        </p>
+        `;
+    }
+
+    /* ================= SANTUARIO ================= */
+    if(lugar === "santuario"){
+        contenido = `
+        <h2>Santuario del Señor del Cerrito</h2>
+
+    
+
+        <p>
+        Ubicado en un cerro de gran valor simbólico, este sitio conserva
+        continuidad sagrada desde tiempos prehispánicos.
+        Para otomíes y mazahuas, los cerros representaban fertilidad,
+        agua y conexión espiritual.
+        </p>
+
+        <p>
+        Tras la Conquista, los evangelizadores resignificaron el espacio
+        colocando la imagen del Señor del Cerrito,
+        integrándolo al sistema religioso colonial.
+        </p>
+
+        <p>
+        Desde la arqueología histórica, se interpreta como una superposición simbólica:
+        el espacio mantiene su carácter sagrado, aunque con un nuevo significado.
+        </p>
+
+        <p>
+        Actualmente es centro de peregrinaciones, celebraciones patronales
+        y rituales que conservan elementos agrícolas antiguos.
+        </p>
+        `;
+    }
+
+    /* ================= FERIA DEL PULQUE ================= */
+    if(lugar === "feria"){
+        contenido = `
+        <h2>Feria del Pulque de Jiquipilco</h2>
+
+
+        <p>
+        El pulque tiene raíces prehispánicas y estaba vinculado
+        a rituales religiosos. En la mitología mexica,
+        se asociaba con Mayahuel y los Centzon Totochtin.
+        </p>
+
+        <p>
+        El maguey fue una planta fundamental para alimento,
+        fibras y producción de aguamiel.
+        </p>
+
+        <p>
+        Durante la época colonial, el pulque se convirtió
+        en producto comercial importante y hoy Jiquipilco
+        es uno de los principales productores del Estado de México.
+        </p>
+
+        <p>
+        La feria incluye exposición de más de 30 sabores,
+        participación de productores locales,
+        desfiles, elección de Reina Mayahuel
+        y eventos culturales.
+        </p>
+
+        <p>
+        Representa la continuidad de una tradición ancestral
+        convertida en símbolo de identidad y orgullo local.
+        </p>
+        `;
+    }
+
+    modalInfo.innerHTML = contenido;
+    modal.style.display = "flex";
+}
+
+function cerrarModal(){
+    modal.style.display = "none";
+}
+
+window.onclick = function(event) {
+    if (event.target == modal) {
+        cerrarModal();
+    }
+}
+
+</script>
+
+<!-- VISOR DE IMAGEN -->
+<div id="visorImagen" class="visor" onclick="cerrarImagen()">
+    <img id="imagenAmpliada">
+</div>
+
+
+
+</body>
+</html>

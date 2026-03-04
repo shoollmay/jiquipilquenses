@@ -1,0 +1,1457 @@
+/*========================= */
+/* RESET */
+/* ========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Georgia", serif;
+    background-color: #f4f1ea;
+    color: #2c2c2c;
+    line-height: 1.6;
+}
+
+/* ========================= */
+/* NAVBAR */
+/* ========================= */
+
+.navbar {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background-color: #1f1f1f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 18px 20px;
+    z-index: 1000;
+}
+
+.logo {
+    position: absolute;
+    left: 25px;
+    color: #e0c097;
+    font-size: 16px;
+    letter-spacing: 2px;
+}
+
+.links {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.links a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s ease;
+    white-space: nowrap;
+}
+
+.links a:hover {
+    color: #e0c097;
+}
+
+/* ========================= */
+/* HERO */
+/* ========================= */
+
+.hero {
+    height: 90vh;
+    background: url("imagenes/encabezado.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 70px;
+}
+
+.overlay {
+    background: rgba(0,0,0,0.6);
+    padding: 50px 70px;
+    text-align: center;
+}
+
+.overlay h1 {
+    color: white;
+    font-size: 48px;
+    letter-spacing: 2px;
+}
+
+.overlay h2 {
+    color: #e0c097;
+    font-weight: 300;
+    margin-top: 10px;
+    letter-spacing: 1px;
+}
+
+/* ========================= */
+/* GALERÍA POLAROID */
+/* ========================= */
+
+.galeria-modal{
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.galeria h2 {
+    margin-bottom: 90px;   /* más espacio */
+    font-weight: 400;
+    letter-spacing: 3px;
+    
+}
+
+/* CONTENEDOR */
+.polaroid-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 60px;
+    max-width: 1100px;
+    margin: 80px auto 0 auto;
+}
+
+/* TARJETA POLAROID */
+.polaroid {
+    background: #ffffff;
+    padding: 15px 15px 35px 15px;
+    width: 220px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+    transform: rotate(-2deg);
+    transition: all 0.4s ease;
+}
+
+/* Variaciones de inclinación */
+.polaroid:nth-child(2) {
+    transform: rotate(3deg);
+}
+
+.polaroid:nth-child(3) {
+    transform: rotate(-4deg);
+}
+
+.polaroid:nth-child(4) {
+    transform: rotate(2deg);
+}
+
+.polaroid:nth-child(5) {
+    transform: rotate(-3deg);
+}
+
+.polaroid:nth-child(6) {
+    transform: rotate(3deg);
+}
+
+.polaroid:nth-child(7) {
+    transform: rotate(-4deg);
+}
+
+.polaroid:nth-child(8) {
+    transform: rotate(2deg);
+}
+
+
+/* Imagen */
+.polaroid img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    filter: sepia(80%);
+    transition: 0.4s ease;
+}
+
+/* Texto estilo manuscrito */
+.polaroid p {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #444;
+}
+
+/* Hover elegante */
+.polaroid:hover {
+    transform: rotate(0deg) scale(1.08);
+    z-index: 10;
+}
+
+.polaroid:hover img {
+    filter: sepia(0%);
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #1f1f1f;
+    color: #aaa;
+    font-size: 14px;
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+    .overlay h1 {
+        font-size: 30px;
+    }
+
+    .overlay {
+        padding: 30px;
+    }
+
+    .links {
+        display: none;
+    }
+
+}
+
+
+/* ========================= */
+/* TURISMO PREMIUM */
+/* ========================= */
+
+.turismo-seccion {
+    background: linear-gradient(to bottom, #000 30%, #1b2a1f 100%);
+    padding-bottom: 120px;
+    overflow: hidden;
+}
+
+/* ========================= */
+/* HEADER IMPACTANTE */
+/* ========================= */
+
+.turismo-header {
+    background: #000;
+    padding: 100px 20px 80px 20px;
+    text-align: center;
+}
+
+/* TITULO MÁS LLAMATIVO */
+.turismo-header h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 75px;
+    letter-spacing: 8px;
+    color: #e0c097;
+    margin-bottom: 20px;
+    text-shadow: 0 0 30px rgba(224,192,151,0.6);
+}
+
+.turismo-header p {
+    font-size: 20px;
+    color: #ddd;
+    font-weight: 300;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* ========================= */
+/* CONTENEDOR TARJETAS */
+/* ========================= */
+
+.patrimonio-contenedor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    margin-top: 60px;
+    flex-wrap: wrap;
+}
+
+/* ========================= */
+/* TARJETAS CON IMAGEN */
+/* ========================= */
+
+.btn-img {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 300px;
+    height: 350px;
+    background: #6b4a2f;
+    border-radius: 18px;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+    transition: 0.4s ease;
+    border: none;
+    padding: 18px;
+}
+
+/* EFECTO HOVER PREMIUM */
+.btn-img:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.6);
+}
+
+/* IMAGEN UNIFORME */
+.btn-img img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* TITULO TARJETA */
+.btn-img span {
+    font-family: 'Cinzel', serif;
+    margin-top: 15px;
+    font-size: 20px;
+    letter-spacing: 2px;
+    color: #fff;
+    text-align: center;
+    width: 100%;
+}
+
+/* ========================= */
+/* MODAL PREMIUM */
+/* ========================= */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+    backdrop-filter: blur(6px);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-contenido {
+    background: #111;
+    color: #ddd;
+    padding: 50px;
+    max-width: 900px;
+    width: 90%;
+    border-radius: 20px;
+    border: 1px solid #e0c097;
+    box-shadow: 0 0 40px rgba(224,192,151,0.3);
+    animation: fadeIn 0.5s ease;
+    max-height: 85vh;
+    overflow-y: auto;
+}
+
+/* TITULOS DEL MODAL */
+.modal-contenido h2 {
+    font-family: 'Cinzel', serif;
+    color: #e0c097;
+    margin-bottom: 20px;
+    letter-spacing: 3px;
+    font-size: 32px;
+}
+
+.modal-contenido h3 {
+    color: #e0c097;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.modal-contenido p {
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* BOTÓN CERRAR */
+.cerrar {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 28px;
+    cursor: pointer;
+    color: #e0c097;
+}
+
+/* ========================= */
+/* ANIMACIÓN */
+/* ========================= */
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ========================= */
+/* RESPONSIVO */
+/* ========================= */
+
+@media (max-width: 900px) {
+
+    .turismo-header h1 {
+        font-size: 45px;
+        letter-spacing: 4px;
+    }
+
+    .patrimonio-contenedor {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .btn-img {
+        width: 90%;
+        height: 340px;
+    }
+}
+
+/* ========================= */
+/* MODAL TURISMO */
+/* ========================= */
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.85);
+    backdrop-filter: blur(5px);
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+.modal-contenido {
+    background: white;
+    width: 90%;
+    max-width: 800px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 30px;
+    border-radius: 15px;
+    position: relative;
+    animation: aparecer 0.3s ease;
+}
+
+.modal-contenido h2{
+    background: black;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.modal-contenido h3{
+    margin-top: 20px;
+    color: #b8860b;
+}
+
+.modal-contenido ul{
+    padding-left: 20px;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.galeria img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.05);
+}
+
+
+/* ====== SECCIÓN PATRIMONIO ====== */
+.patrimonio-seccion {
+    padding: 60px 20px;
+}
+
+/* CONTENEDOR GENERAL */
+.patrimonio-contenedor {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+    margin-top: 40px;
+}
+
+/* IMAGEN IZQUIERDA */
+.patrimonio-imagen img {
+    width: 350px; /* Imagen más pequeña */
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* BOTONES DERECHA */
+.patrimonio-botones {
+    display: flex;
+    gap: 20px;
+}
+
+/* ESTILO BOTONES */
+.patrimonio-botones button {
+    padding: 15px 30px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    background-color: #5a3e2b;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* EFECTO HOVER */
+.patrimonio-botones button:hover {
+    background-color: #8c6b4f;
+    transform: translateY(-3px);
+}
+
+/* ========================= */
+/* HISTORIA */
+/* ========================= */
+
+:root{
+    --obsidiana:#0f0f0f;
+    --tierra:#3b2a1e;
+    --rojo-arcilla:#8c3b2e;
+    --oro-antiguo:#c6a75e;
+    --arena:#d9c7a3;
+}
+
+.hero-prehispanico{
+    height:100vh;
+    background:url("imagenes/montana.png") center/cover no-repeat;
+    position:relative;
+}
+
+.hero-overlay{
+    background:linear-gradient(to bottom, rgba(0,0,0,0.7), var(--obsidiana));
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:var(--arena);
+}
+
+.hero-overlay h1{
+    font-size:90px;
+    letter-spacing:18px;
+    color:var(--oro-antiguo);
+    text-shadow:0 0 40px black;
+}
+
+.fecha{
+    margin-top:20px;
+    background:var(--rojo-arcilla);
+    padding:8px 20px;
+    border-radius:30px;
+}
+
+
+
+
+/* SECCIÓN COSMOVISIÓN */
+.introduccion-cosmovision{
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: 500;
+    text-align: justify;
+}
+
+.botones-cosmovision{
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.botones-cosmovision button{
+    padding: 12px 25px;
+    border: none;
+    background: linear-gradient(135deg, #000, #b8860b);
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.botones-cosmovision button:hover{
+    transform: scale(1.05);
+}
+
+/* MODAL */
+.modal-plano{
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.85);
+    backdrop-filter: blur(6px);
+    justify-content: center;
+    align-items: center;
+    z-index: 3000;
+}
+
+.contenido-plano{
+    background: rgb(138, 135, 135);
+    width: 85%;
+    max-width: 600px;
+    padding: 40px;
+    border-radius: 20px;
+    position: relative;
+    animation: aparecer 0.4s ease;
+}
+
+.contenido-plano h2{
+    background: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contenido-plano p{
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.cerrar{
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+@keyframes aparecer{
+    from{
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    to{
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* SECCIÓN SABÍAS QUE */
+.sabias-que{
+    position: relative;
+    padding: 10px 0;
+}
+
+.sabias-que::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        #000 0%,
+        #000 30%,
+        rgba(0,0,0,0.7) 60%,
+        rgba(255,255,255,0.9) 100%
+    );
+    z-index: -1;
+}
+
+.sabias-contenedor{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background: linear-gradient(135deg, #111, #1f1f1f);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+    border-left: 6px solid #b8860b;
+}
+
+.sabias-imagen img{
+    width: 350px;
+    border-radius: 15px;
+    transition: 0.4s ease;
+}
+
+.sabias-imagen img:hover{
+    transform: scale(1.05);
+}
+
+.sabias-texto{
+    color: white;
+}
+
+.sabias-texto h2{
+    background: #b8860b;
+    color: black;
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.sabias-texto p{
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 900px){
+    .sabias-contenedor{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .sabias-imagen img{
+        width: 100%;
+    }
+}
+
+/* SECCIÓN DEIDADES */
+.deidades-section{
+    margin: 120px auto;
+    width: 90%;
+    text-align: center;
+}
+
+
+
+.intro-deidades{
+    max-width: 900px;
+    margin: 0 auto 40px auto;
+    font-size: 18px;
+    line-height: 1.6;
+    color: rgb(206, 200, 200);
+}
+
+/* CONTENEDOR TARJETAS */
+.flip-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+}
+
+/* TARJETA */
+.flip-card{
+    perspective: 1000px;
+    cursor: pointer;
+}
+
+.flip-inner{
+    position: relative;
+    width: 100%;
+    height: 370px;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+}
+
+.flip-card.active .flip-inner{
+    transform: rotateY(180deg);
+}
+
+.flip-front, .flip-back{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    backface-visibility: hidden;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* FRENTE */
+.flip-front{
+    background: #000;
+    color: white;
+}
+
+.flip-front img{
+    width: 100%;
+    height: 75%;
+    object-fit: cover;
+}
+
+.flip-front h3{
+    padding: 15px;
+}
+
+/* PARTE TRASERA */
+.flip-back{
+    background: linear-gradient(135deg, #000, #b8860b);
+    color: white;
+    transform: rotateY(180deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    font-size: 17px;
+}
+
+/* TEXTO FINAL */
+.texto-deidades-final{
+    max-width: 900px;
+    margin: 80px auto 0 auto;
+    font-size: 18px;
+    line-height: 1.7;
+    color: white;
+}
+
+
+/* CONTENEDOR CON IMAGEN DE FONDO */
+.fondo-deidades{
+    position: relative;
+    background-image: url("imagenes/deidades.png");
+    background-size: cover;
+    background-position: center;
+    padding: 120px 0;
+    margin-bottom: 60px;
+}
+
+/* CAPA OSCURA DIFUMINADA */
+.fondo-deidades::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(0,0,0,0.8),
+        rgba(0,0,0,0.6),
+        rgba(0,0,0,0.9)
+    );
+}
+
+/* TÍTULO ENCIMA */
+.titulo-deidades{
+    position: relative;
+    background: black;
+    color: white;
+    display: inline-block;
+    padding: 20px 50px;
+    border-radius: 12px;
+    font-size: 36px;
+    z-index: 2;
+}
+
+/* SECCIÓN RITUAL */
+.ritual-section{
+    margin: 120px auto;
+    width: 90%;
+}
+
+/* FONDO SUPERIOR */
+.fondo-ritual{
+    background-image: url("imagenes/ritual.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0;
+    position: relative;
+    margin-bottom: 60px;
+}
+
+.fondo-ritual::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.75);
+}
+
+.titulo-ritual{
+    position: relative;
+    background: black;
+    color: white;
+    display: inline-block;
+    padding: 20px 50px;
+    border-radius: 12px;
+    font-size: 34px;
+    z-index: 2;
+}
+
+/* CONTENEDOR TARJETAS */
+.ritual-contenedor{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+}
+
+/* TARJETAS */
+.ritual-card{
+    background: linear-gradient(135deg, #111, #1f1f1f);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    transition: 0.4s ease;
+    border-top: 4px solid #b8860b;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+}
+
+.ritual-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+/* ICONO */
+.ritual-icono{
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.ritual-card h3{
+    margin-bottom: 15px;
+    color: #b8860b;
+}
+
+.ritual-card p{
+    line-height: 1.6;
+    font-size: 17px;
+}
+
+/* SECCIÓN GENERAL */
+.zonas-section{
+    width: 90%;
+    margin: 120px auto;
+}
+
+/* CONTENEDOR FLEX */
+.zonas-contenedor{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+/* TEXTO IZQUIERDA */
+.zonas-texto{
+    flex: 1;
+}
+
+.zonas-texto h2{
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.zonas-texto p{
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* IMAGEN DERECHA */
+.imagen-interactiva{
+    flex: 1;
+    position: relative;
+}
+
+.imagen-interactiva img{
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+/* BOTONES CIRCULARES */
+.punto{
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background: #000000;
+    color: white;
+    font-weight: bold;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(184,134,11,0.8);
+    transition: 0.3s ease;
+}
+
+.punto:hover{
+    transform: scale(1.3);
+    background: #b8860b;
+}
+
+/* POSICIÓN DE LOS BOTONES (AJUSTABLES) */
+.punto1{ top: 40%; left: 30%; }
+.punto2{ top: 65%; left: 55%; }
+.punto3{ top: 25%; left: 70%; }
+
+/* INFORMACIÓN QUE APARECE */
+.info-zonas{
+    margin-top: 40px;
+    padding: 30px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #000, #1f1f1f);
+    color: white;
+    display: none;
+    animation: fadeIn 0.4s ease;
+}
+
+/* ANIMACIÓN */
+@keyframes fadeIn{
+    from{opacity:0; transform: translateY(20px);}
+    to{opacity:1; transform: translateY(0);}
+}
+
+/* RESPONSIVE */
+@media(max-width: 900px){
+    .zonas-contenedor{
+        flex-direction: column;
+    }
+}
+
+/* FONDO OSCURO */
+.modal{
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.85);
+    backdrop-filter: blur(5px);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+/* CAJA CENTRAL */
+.modal-contenido{
+    background: linear-gradient(135deg, #111, #1f1f1f);
+    color: white;
+    width: 80%;
+    max-width: 600px;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 40px rgba(184,134,11,0.8);
+    position: relative;
+    animation: aparecer 0.4s ease;
+}
+
+/* BOTÓN CERRAR */
+.cerrar{
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
+    cursor: pointer;
+    color: #b8860b;
+    transition: 0.3s;
+}
+
+.cerrar:hover{
+    color: white;
+    transform: scale(1.2);
+}
+
+/* ANIMACIÓN */
+@keyframes aparecer{
+    from{
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to{
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* ========================= */
+/* LOZALIZACIÓN */
+/* ========================= */
+/* HERO */
+.hero-localizacion{
+    height: 50vh;
+    background: url("imagenes/localizacion.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0px;
+}
+
+.overlay-localizacion{
+    background: rgba(0,0,0,0.65);
+    padding: 60px;
+    text-align: center;
+    color: white;
+}
+
+.overlay-localizacion h1{
+    font-size: 60px;
+    letter-spacing: 7px;
+    color: #e0c097;
+     margin-top: 50px; 
+}
+
+.overlay-localizacion p{
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+/* SECCIÓN */
+.localizacion-section{
+    padding: 120px 10%;
+    background: linear-gradient(to bottom, #000, #1f1f1f);
+    color: white;
+}
+
+.localizacion-contenedor{
+    display: flex;
+    align-items: center;
+    gap: 200px;
+}
+
+/* TEXTO */
+.localizacion-texto{
+    flex: 1;
+}
+
+.localizacion-texto h2{
+    font-size: 40px;
+    color: #b8860b;
+    margin-bottom: 25px;
+}
+
+.localizacion-texto p{
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* IMAGEN */
+.localizacion-imagen{
+    flex: 1;
+    position: relative;
+}
+
+.localizacion-imagen img{
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+    transition: 0.4s ease;
+}
+
+.localizacion-imagen img:hover{
+    transform: scale(1.05);
+}
+
+/* BADGE ALTURA */
+.badge-altura{
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    background: #b8860b;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-weight: bold;
+    box-shadow: 0 0 20px rgba(184,134,11,0.7);
+}
+
+/* RESPONSIVE */
+@media(max-width: 900px){
+    .localizacion-contenedor{
+        flex-direction: column;
+    }
+
+    .overlay-localizacion h1{
+        font-size: 38px;
+    }
+}
+
+/* ========================= */
+/* LENGUAS */
+/* ========================= */
+
+/* HERO */
+.hero-lenguas{
+    height: 50vh;
+    background: url("imagenes/lenguas.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.overlay-lenguas{
+    background: rgba(0,0,0,0.7);
+    padding: 60px;
+    text-align: center;
+    color: white;
+}
+
+.overlay-lenguas h1{
+    font-size: 60px;
+    letter-spacing: 5px;
+    color: #e0c097;
+}
+
+.overlay-lenguas p{
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+/* INFORMACIÓN */
+.lenguas-info{
+    padding: 100px 12%;
+    background: linear-gradient(to bottom, #000, #1a1a1a);
+    color: white;
+    text-align: center;
+}
+
+.contenido-lenguas h2{
+    font-size: 40px;
+    color: #b8860b;
+    margin-bottom: 30px;
+}
+
+.contenido-lenguas p{
+    font-size: 19px;
+    line-height: 1.8;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* SECCIONES */
+.lengua-seccion{
+    padding: 80px 10%;
+    text-align: center;
+    background: #111;
+    color: white;
+}
+
+.titulo-lengua{
+    font-size: 40px;
+    color: #b8860b;
+    margin-bottom: 40px;
+}
+
+/* IMÁGENES */
+.imagenes-lengua{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.imagenes-lengua img{
+    width: 350px;
+    border-radius: 20px;
+    transition: 0.4s;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+}
+
+.imagenes-lengua img:hover{
+    transform: scale(1.05);
+}
+
+/* BOTÓN */
+.btn-poema{
+    padding: 12px 30px;
+    background: #b8860b;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-poema:hover{
+    background: gold;
+}
+
+/* MODAL */
+.modal{
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-contenido{
+    background: #1a1a1a;
+    padding: 40px;
+    border-radius: 20px;
+    width: 500px;
+    text-align: center;
+}
+
+.cerrar{
+    position: absolute;
+    right: 20px;
+    cursor: pointer;
+    font-size: 25px;
+}
+/* CONTEXTO HISTÓRICO */
+.contexto-lenguas {
+    background-color: #f4f1ea;
+    padding: 60px 20px;
+}
+
+.contenedor-contexto {
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+}
+
+.contenedor-contexto h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+    color: #5a3e2b;
+}
+
+.contenedor-contexto p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* ========================= */
+/* HERO */
+/* ========================= */
+/* HERO */
+.hero-codice{
+    height:70vh;
+    background:url("imagenes/copia.jpeg") center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.overlay-codice{
+    background:rgba(0,0,0,0.75);
+    padding:60px;
+    text-align:center;
+    color:white;
+}
+
+.overlay-codice h1{
+    font-size:50px;
+    letter-spacing:4px;
+    color:#d4af37;
+}
+
+/* SECCIONES FLEX GENERALES */
+
+.seccion-flex{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:60px;
+    padding:100px 10%;
+    background:#111;
+    color:white;
+}
+
+.seccion-flex:nth-child(even){
+    background:#1a1a1a;
+}
+
+/* Alternar orden */
+.invertida{
+    flex-direction:row-reverse;
+}
+
+.texto{
+    flex:1.2;
+}
+
+.texto h2{
+    color:#d4af37;
+    margin-bottom:25px;
+}
+
+.texto p{
+    margin-bottom:15px;
+}
+
+.imagen{
+    flex:1;
+    text-align:center;
+}
+
+.imagen img{
+    width:100%;
+    max-width:400px;
+    border-radius:15px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.6);
+}
+
+/* TARJETAS */
+.contenedor-codice{
+    display:flex;
+    gap:60px;
+    padding:100px 10%;
+    background:#1a1a1a;
+    color:white;
+    align-items:center;
+}
+
+.col-tarjetas{
+    flex:1.2;
+}
+
+.grid-cards{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+}
+
+.card{
+    background:#262626;
+    padding:25px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 40px rgba(0,0,0,0.6);
+}
+
+.col-imagen-grande{
+    flex:1;
+    text-align:center;
+}
+
+.col-imagen-grande img{
+    width:100%;
+    max-width:450px;
+    border-radius:15px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.7);
+}
+
+/* FOOTER */
+footer{
+    background:#000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+
+    .seccion-flex,
+    .contenedor-codice{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .invertida{
+        flex-direction:column;
+    }
+
+    .grid-cards{
+        grid-template-columns:1fr;
+    }
+}

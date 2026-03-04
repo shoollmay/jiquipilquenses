@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Historia - Jiquipilco</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<!-- ====== MENÚ SUPERIOR ====== -->
+<nav class="navbar">
+    <div class="logo">Jiquipilco</div>
+
+    <div class="links">
+        <a href="index.html">Inicio</a>
+        <a href="localizacion.html">Localización</a>
+        <a href="historia.html" class="activo">Historia</a>
+        <a href="codice.html">Códice</a>
+        <a href="lenguas.html">Lenguas</a>
+<a href="patrimonio.html">Patrimonio Histórico</a>
+    </div>
+</nav>
+
+<section class="hero-prehispanico">
+    <div class="hero-overlay">
+        <h1>X I Q U I P I L C O</h1>
+        <p>Frontera sagrada entre el Occidente y el Centro de México </p>
+        <span class="fecha">400 a.C – 1478</span>
+        <p class="introduccion-cosmovision">
+Las montañas eran los puntos donde se encontraban tres planos fundamentales dentro de la cosmovisión prehispánica:
+</p>
+
+<div class="botones-cosmovision">
+    <button onclick="abrirPlano('humano')">👤 Humano</button>
+    <button onclick="abrirPlano('dioses')">🔥 Dioses</button>
+    <button onclick="abrirPlano('inframundo')">🌑 Inframundo</button>
+</div>
+
+    </div>
+</section>
+
+
+<script>
+function abrirPlano(tipo){
+
+    const titulo = document.getElementById("tituloPlano");
+    const texto = document.getElementById("textoPlano");
+    const modal = document.getElementById("modalPlano");
+
+    if(tipo === "humano"){
+    titulo.innerHTML = "👤 Plano Humano";
+    texto.innerHTML = `
+        <p>
+        Para los pueblos otomíes y mazahuas, las montañas eran parte esencial de la vida cotidiana. 
+        En sus laderas se asentaban comunidades, se cultivaban los alimentos y se realizaban actividades fundamentales para la subsistencia.
+        </p>
+
+        <p>
+        Estos espacios no solo eran habitados, sino respetados, ya que se reconocía a la naturaleza 
+        como una fuerza viva con la que se debía mantener equilibrio y armonía.
+        </p>
+    `;
+    }
+
+    if(tipo === "dioses"){
+        titulo.innerHTML = "🔥 Plano de los Dioses";
+        texto.innerHTML = `
+        <p>
+            Las montañas eran consideradas morada de las deidades, especialmente aquellas relacionadas con el fuego, 
+            el agua, la lluvia y la fertilidad.
+        </p>
+
+        <p>
+        En lugar de grandes templos, los otomíes y mazahuas construyeron pequeños adoratorios y espacios rituales donde 
+        se realizaban ofrendas y ceremonias para mantener el favor divino y asegurar la continuidad de la vida.
+
+        </p>
+    `;
+    }
+
+    if(tipo === "inframundo"){
+        titulo.innerHTML = "🌑 Inframundo";
+        texto.innerHTML = `
+        <p>
+            El interior de las montañas era concebido como una entrada al inframundo, un espacio sagrado vinculado al 
+            origen de la vida, la muerte y la renovación.
+        </p>
+
+        <p>
+            Al ser también lugares donde nacía el agua, se creía que desde su interior emergían las fuerzas que alimentaban
+             a la tierra, reforzando su carácter espiritual y su importancia dentro de la cosmovisión prehispánica.
+        </p>
+    `;
+    }
+
+    modal.style.display = "flex";
+}
+
+function cerrarPlano(){
+    document.getElementById("modalPlano").style.display = "none";
+}
+
+/* Cerrar si se hace click fuera */
+window.onclick = function(event){
+    const modal = document.getElementById("modalPlano");
+    if(event.target === modal){
+        modal.style.display = "none";
+    }
+}
+</script>
+
+<script>
+function mostrarInfo(tipo){
+
+    const modal = document.getElementById("modalZonas");
+    const contenido = document.getElementById("contenidoModal");
+
+    if(tipo === "viviendas"){
+        contenido.innerHTML = `
+            <h2>Viviendas</h2>
+            <p>
+            Los pueblos otomí y mazahua habitaban asentamientos dispersos en zonas montañosas 
+            y elevadas, ubicados estratégicamente para la vigilancia del territorio y su 
+            conexión espiritual con la naturaleza. Sus viviendas prehispánicas se construían 
+            adaptándose a la pendiente del cerro, sobre bases de piedra y utilizando materiales 
+            naturales como madera, paja y pencas de maguey.
+            </p>
+        `;
+    }
+
+    if(tipo === "agricultura"){
+        contenido.innerHTML = `
+            <h2>Agricultura</h2>
+            <p>
+            Para garantizar su subsistencia, desarrollaron terrazas agrícolas en las laderas, 
+            donde cultivaban maíz, frijol, chile y calabaza, aprovechando al máximo el entorno
+             natural y las condiciones del terreno montañoso.
+            </p>
+        `;
+    }
+
+    if(tipo === "asentamientos"){
+        contenido.innerHTML = `
+            <h2>Asentamientos</h2>
+            <p>
+            En localidades como Santa Cruz Tepexpan, San Miguel Yuxtepec, Tres Cerros y San 
+            Bartolo Oxtotitlán se han identificado restos de estas viviendas y terrazas, 
+            lo que confirma la organización territorial y el conocimiento ambiental de estas culturas.
+            </p>
+        `;
+    }
+
+    modal.style.display = "flex";
+}
+
+function cerrarModal(){
+    document.getElementById("modalZonas").style.display = "none";
+}
+
+/* Cerrar al hacer click fuera */
+window.onclick = function(event){
+    const modal = document.getElementById("modalZonas");
+    if(event.target === modal){
+        modal.style.display = "none";
+    }
+}
+</script>
+
+<!-- MODAL EMERGENTE -->
+<div id="modalZonas" class="modal">
+
+    <div class="modal-contenido">
+        <span class="cerrar" onclick="cerrarModal()">&times;</span>
+        <div id="contenidoModal"></div>
+    </div>
+
+</div>
+
+</body>
+
+<!-- MODAL COSMOVISIÓN -->
+<div id="modalPlano" class="modal-plano">
+    <div class="contenido-plano">
+        <span class="cerrar" onclick="cerrarPlano()">&times;</span>
+        <h2 id="tituloPlano"></h2>
+        <p id="textoPlano"></p>
+    </div>
+</div>
+
+<section class="sabias-que">
+    
+    <div class="sabias-contenedor">
+
+        <div class="sabias-imagen">
+            <img src="imagenes/tepe.png" >
+        </div>
+
+        <div class="sabias-texto">
+            <h2> ¿Sabías que?</h2>
+            <p>
+            Uno de los sitios más importantes fue el <strong>Cerro de Santa Cruz Tepexpan</strong>, 
+            en Jiquipilco, conocido como el <strong>Monte Sagrado de los Mazahuas</strong>, 
+            donde existió un antiguo templo prehispánico o teocalli.
+            </p>
+
+            <p>
+            A este lugar acudían otomíes y mazahuas para rendir culto, 
+            lo que convirtió al cerro en un centro religioso de gran importancia regional.
+            </p>
+
+        </div>
+
+    </div>
+
+<div class="fondo-deidades">
+    <h2 class="titulo-deidades"> Deidades Veneradas</h2>
+</div>
+
+<section class="deidades-section">
+
+    <div class="intro-deidades">
+        <p>
+        Aunque no se conoce con certeza qué deidad era adorada específicamente en este monte,
+        las fuentes históricas permiten identificar a varias divinidades importantes
+        para los pueblos otomíes y mazahuas.
+        </p>
+    </div>
+
+    <div class="flip-container">
+
+        <!-- OTONTECUHTLI -->
+        <div class="flip-card" onclick="this.classList.toggle('active')">
+            <div class="flip-inner">
+                <div class="flip-front">
+                    <img src="imagenes/otontecuhtli.jpg" alt="Otontecuhtli">
+                    <h3>Otontecuhtli</h3>
+                </div>
+                <div class="flip-back">
+                    <p>Dios del fuego, la guerra y la muerte, representaba la fuerza vital y protectora del pueblo otomí, donde el fuego era símbolo de poder y continuidad comunitaria.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- XOLOTL -->
+        <div class="flip-card" onclick="this.classList.toggle('active')">
+            <div class="flip-inner">
+                <div class="flip-front">
+                    <img src="imagenes/xolotl.jpg" alt="Xólotl">
+                    <h3>Xólotl</h3>
+                </div>
+                <div class="flip-back">
+                    <p>Es considerado ancestro común de otomíes y mazahuas, reflejando un origen mítico compartido y la idea de transformación y dualidad.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ATETEIN -->
+        <div class="flip-card" onclick="this.classList.toggle('active')">
+            <div class="flip-inner">
+                <div class="flip-front">
+                    <img src="imagenes/atetein.jpg" alt="Atetein">
+                    <h3>Atetein</h3>
+                </div>
+                <div class="flip-back">
+                    <p>Dios otomí del agua venerado en las montañas, simbolizaba la fertilidad y la vida; su culto pudo haberse integrado posteriormente al de Tláloc tras la influencia mexica.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- YOXIPPA -->
+        <div class="flip-card" onclick="this.classList.toggle('active')">
+            <div class="flip-inner">
+                <div class="flip-front">
+                    <img src="imagenes/yoxippa.jpg" alt="Yoxippa">
+                    <h3>Yoxippa</h3>
+                </div>
+                <div class="flip-back">
+                    <p>Mencionada por Sahagún, evidencia la riqueza del antiguo panteón otomí, aunque su identidad exacta aún es desconocida.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="texto-deidades-final">
+        <p>
+        Debido a que las montañas eran vistas como lugares donde nace el agua,
+        el culto a divinidades relacionadas con la lluvia y la fertilidad fue
+        fundamental en Xiquipilco.
+        </p>
+
+        <p>
+        Este carácter sagrado se mantiene hasta la actualidad, ya que el cerro
+        continúa siendo visitado por miles de peregrinos. En estas celebraciones
+        persiste un sincretismo religioso visible en danzas, rituales y prácticas
+        que combinan elementos prehispánicos y cristianos.
+        </p>
+    </div>
+
+</section>
+
+
+<section class="ritual-section">
+
+    <div class="fondo-ritual">
+        <h2 class="titulo-ritual"> Tradición ritual y sitios sagrados</h2>
+    </div>
+
+    <div class="ritual-contenedor">
+
+        <!-- BLOQUE 1 -->
+        <div class="ritual-card">
+            <div class="ritual-icono">🗿</div>
+            <h3>Figurillas rituales</h3>
+            <p>
+            La tradición oral de Santa Cruz Tepexpan menciona la existencia 
+            de antiguas figurillas antropomorfas conocidas como “caballeros”, 
+            posiblemente representaciones de deidades del agua como Atetein o Tláloc.
+            Aunque ya no se conservan, su recuerdo refuerza la importancia ritual del lugar.
+            </p>
+        </div>
+
+        <!-- BLOQUE 2 -->
+        <div class="ritual-card">
+            <div class="ritual-icono">🕳️</div>
+            <h3>Cuevas y rocas sagradas</h3>
+            <p>
+            En comunidades como San Bartolo Oxtotitlán se han identificado 
+            cuevas y formaciones rocosas donde los pueblos prehispánicos rendían culto, 
+            considerándolas espacios sagrados vinculados a la naturaleza.
+            </p>
+        </div>
+
+        <!-- BLOQUE 3 -->
+        <div class="ritual-card">
+            <div class="ritual-icono">✝️</div>
+            <h3>Continuidad ritual</h3>
+            <p>
+            Durante la época colonial, estas prácticas continuaron sustituyendo 
+            antiguos ídolos por imágenes cristianas elaboradas con materiales similares, 
+            dando origen a un sincretismo religioso que persiste hasta hoy.
+            </p>
+        </div>
+
+    </div>
+
+<section class="zonas-section">
+
+    <div class="zonas-contenedor">
+
+        <!-- LADO IZQUIERDO -->
+        <div class="zonas-texto">
+            <h2>Zonas habitacionales y formas de vida</h2>
+            <p>
+                Los otomíes y mazahuas vivían en asentamientos dispersos, principalmente 
+                en zonas montañosas. 
+            </p>
+            <p> 
+                Explora los puntos interactivos en la imagen.
+            </p>
+        </div>
+
+        <!-- LADO DERECHO -->
+        <div class="imagen-interactiva">
+
+            <img src="imagenes/cerro.jpg" alt="Cerro habitacional">
+
+            <!-- BOTONES -->
+            <div class="punto punto1" onclick="mostrarInfo('viviendas')">🏚️</div>
+            <div class="punto punto2" onclick="mostrarInfo('agricultura')">🌽</div>
+            <div class="punto punto3" onclick="mostrarInfo('asentamientos')">🗺️</div>
+
+        </div>
+
+    </div>
+
+    <!-- CONTENEDOR INFORMACIÓN -->
+    <div id="infoZonas" class="info-zonas"></div>
+
+</section>
+
+
+</section>
+<footer>
+    <p>© 2026 Jiquipilquenses Desenterrando el Pasado</p>
+</footer>
+
+</html>
+

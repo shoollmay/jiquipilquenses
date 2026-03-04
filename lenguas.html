@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Jiquipilquenses Desenterrando el Pasado</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">JIQUILPILCO</div>
+    <div class="links">
+        <a href="index.html">Inicio</a>
+        <a href="localizacion.html">Localización</a>
+        <a href="historia.html">Historia</a>
+        <a href="codice.html">Códice</a>
+        <a href="lenguas.html" class="activo">Lenguas</a>
+<a href="patrimonio.html">Patrimonio Histórico</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero-lenguas">
+    <div class="overlay-lenguas">
+        <h1>Lenguas Originarias</h1>
+        <p>Raíces vivas del territorio</p>
+    </div>
+</section>
+
+<!-- INTRODUCCIÓN -->
+<section class="lenguas-info">
+    <div class="contenido-lenguas">
+        <h2>Contexto Histórico</h2>
+
+        <p>
+            Antes de la Conquista española, la región de Jiquipilco estuvo habitada 
+            principalmente por pueblos <strong>otomíes</strong> y <strong>mazahuas</strong>, 
+            cuyas lenguas pertenecen a la familia oto-mangue, una de las más antiguas de México.
+        </p>
+
+        <p>
+            También existió influencia del <strong>náhuatl</strong>, lengua que se extendió 
+            por el poder mexica y que dejó huella en nombres de lugares como 
+            <strong>“Jiquipilco”</strong>.
+        </p>
+
+        <p>
+            Tras la Conquista, el español se convirtió en la lengua oficial; sin embargo, 
+            el otomí y el mazahua han logrado mantenerse vivos hasta la actualidad, 
+            representando una herencia cultural fundamental del municipio.
+        </p>
+    </div>
+</section>
+
+
+
+<!-- ================= MAZAHUA ================= -->
+<section class="lengua-seccion">
+    <h2 class="titulo-lengua">Mazahua</h2>
+
+    <div class="imagenes-lengua">
+        <img src="imagenes/1.png">
+        <img src="imagenes/2.png">
+
+    </div>
+
+    <button class="btn-poema" onclick="abrirModal('modalMazahua')">
+        Ver poema en Mazahua
+    </button>
+</section>
+
+<!-- ================= OTOMÍ ================= -->
+<section class="lengua-seccion">
+    <h2 class="titulo-lengua">Otomí (Hñähñu)</h2>
+
+    <div class="imagenes-lengua">
+        <img src="imagenes/3.png">
+        <img src="imagenes/4.png">
+    </div>
+
+    <button class="btn-poema" onclick="abrirModal('modalOtomi')">
+        Ver poema en Otomí
+    </button>
+</section>
+
+<!-- ================= MODAL MAZAHUA ================= -->
+<div id="modalMazahua" class="modal">
+    <div class="modal-contenido">
+        <span class="cerrar" onclick="cerrarModal('modalMazahua')">&times;</span>
+        <h3>Poema en Mazahua   </h3>
+
+
+        <audio controls>
+           <source src="audio/mazahua.mp3" type="audio/mpeg">
+        </audio>
+
+        <p><strong>Dya b’úb’úji</strong>
+        <br>Ma mimiji kja xonrrú nu nzhá’á <br>
+        in nita o edyi yo pa’a <br>
+        nuja in chi’i dya mimi kja ngumú. <br>
+        O janrra nu jens’e <br>
+        mi jiodú kja ngo’o <br>
+        nu edyi k’ú jmamú jango mi kärä. <br>
+        Ro mbibi nu jomú <br>
+        ñe o dyonú a yo xankjä <br>
+        ma o jñanrraji a mbo’o.<br><br>
+        Angeze ri pärú.<br><br>
+        O edyi nu ngumú <br>
+        ga kja ri pärúji texeji <br>
+        jä nzi’i ú’ú in m’úb’ú.<br></p>
+
+        <p><strong><br>Ausencia</strong><br>
+        Sentados a la sombra del atardecer <br>
+        la abuela contó los días <br>
+        desde que sus hijos no están en casa. <br>
+        Miró al cielo <br>
+        buscando en las nubes <br>
+        la medida que le dijera lo lejos que están. <br>
+        Escupió a la tierra <br>
+        y preguntó a las hormigas <br>
+        si les han visto bajo el suelo.<br><br>
+
+
+        Ella sabe la verdad.<br><br>
+
+        Repartió la casa <br>
+        para repartir entre todos <br>
+        el dolor de su ausencia.</p>
+
+        
+    </div>
+</div>
+
+<!-- ================= MODAL OTOMÍ ================= -->
+<div id="modalOtomi" class="modal">
+    <div class="modal-contenido">
+        <span class="cerrar" onclick="cerrarModal('modalOtomi')">&times;</span>
+        <h3>Poema en Otomí</h3>
+
+        <audio controls>
+            <source src="audio/otomi.mp3" type="audio/mpeg">
+        </audio>
+
+        <p><strong>Me hñatho</strong><br>
+        Mä tsi megö<br>
+        Hin gi ja ri ts’e:di<br>
+        Pa gi nzohki ko na’ñu hñä.<br>
+        Di ne go mpöhö<br>
+        Di ne go o:de<br>
+        Ri hñä ga tsi le:ngu xuhtsi.<br>
+        Di ne gi xihki:<br>
+        Mä tsi t’u:ki<br>
+        Gi ‘bu:’mä tsi mu:i.<br>
+        Tu’ ro hñä<br>
+        Da ndo:nu: mä hñähu:<br>
+        Da mbu: ro ngande hmä.<br>
+        Da bo:ngi ri ne ro chala do’.</p>
+
+
+        <p><strong><br>Lengua madre</strong><br>
+        Madrecita mía<br>
+        No te esfuerces<br>
+        Por hablar lenguas extrañas.<br>
+        Quiero alegrarme<br>
+        Quiero escuchar<br>
+        Tu lengua de niña.<br>
+        Quiero que me digas:<br>
+        Hijo mío<br>
+        Estás en mi corazón.<br>
+        Siembra la palabra<br>
+        Que florezca nuestra voz<br>
+        Que retiemble el mensaje antiguo.<br>
+        Que de tu boca emane el tesoro.<br></p>
+    </div>
+</div>
+
+<footer>
+© 2026 Jiquipilquenses Desenterrando el Pasado
+</footer>
+
+<script>
+function abrirModal(id){
+    document.getElementById(id).style.display = "flex";
+}
+
+function cerrarModal(id){
+    document.getElementById(id).style.display = "none";
+}
+</script>
+
+</body>
